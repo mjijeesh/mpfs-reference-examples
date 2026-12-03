@@ -75,7 +75,7 @@ extern uint8_t PLIC_mac1_int_IRQHandler(void);
         .static_ip             = { 192, 168, 20, 52 },                              \
         .static_mask           = { 255, 255, 255, 0 },                              \
         .static_gw             = { 192, 168, 20, 1 },                               \
-    },                                                                              \
+    } ,                                                                              \
     {                                                                               \
         /* Port J1: GEM0 Data + GEM1 MDIO, VSC8662 Ch 0 @ MDIO 8 */                 \
         .if_name               = { 'e', '1' },                                      \

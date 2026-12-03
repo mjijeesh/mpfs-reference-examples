@@ -1,15 +1,10 @@
 /*******************************************************************************
- * Copyright 2019-2023 Microchip FPGA Embedded Systems Solutions.
+ * Copyright 2019 Microchip FPGA Embedded Systems Solutions.
  *
  * SPDX-License-Identifier: MIT
  *
- * MPFS HAL Embedded Software
- *
- */
-
-/*******************************************************************************
- * @file entry.S
- * @author Microchip-FPGA Embedded Systems Solutions
+ * @file mss_entry.S
+ * @author Microchip FPGA Embedded Systems Solutions
  * @brief entry functions.
  *
  */
@@ -550,7 +545,6 @@ trap_vector:
     # At this point (2019), both are supported in latest compiler
     # older compiler versions only support mbadaddr, so going with this.
     # See: https://github.com/riscv/riscv-gcc/issues/133
-    #csrr a1, mbadaddr                 # useful for anaysis when things go wrong
     csrr a1, mtval                 # useful for anaysis when things go wrong
     csrr a2, mepc
     jal trap_from_machine_mode

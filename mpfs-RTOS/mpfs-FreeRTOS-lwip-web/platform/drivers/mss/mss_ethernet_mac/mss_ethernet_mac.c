@@ -9,7 +9,11 @@
  * MAC bare metal software driver implementation.
  *
  */
+#ifndef asm
+#define asm __asm__
+#endif
 
+ 
 #include <stdint.h>
 #include <stdbool.h>
 #include <stddef.h>

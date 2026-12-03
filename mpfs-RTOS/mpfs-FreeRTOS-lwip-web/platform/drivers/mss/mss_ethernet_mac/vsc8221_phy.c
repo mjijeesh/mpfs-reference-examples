@@ -25,6 +25,11 @@
  *
  */
 
+#ifndef asm
+#define asm __asm__
+#endif
+
+
 #include "mpfs_hal/mss_hal.h"
 #include "hal/hal.h"
 

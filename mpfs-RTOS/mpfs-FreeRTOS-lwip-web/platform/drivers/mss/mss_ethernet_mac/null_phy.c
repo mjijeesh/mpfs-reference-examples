@@ -15,6 +15,10 @@
  *
  */
 
+#ifndef asm
+#define asm __asm__
+#endif
+
 #include "mpfs_hal/mss_hal.h"
 
 #include "drivers/mss/mss_ethernet_mac/mss_ethernet_registers.h"
