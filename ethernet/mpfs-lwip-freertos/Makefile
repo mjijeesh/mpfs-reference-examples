@@ -2,7 +2,7 @@
 # PolarFire SoC Bare-Metal Network Application Makefile
 # ==============================================================================
 
-TARGET ?= mpfs-freertos
+TARGET ?= mpfs-lwip-freertos-app
 BOARD  ?= $(if $(board),$(board),mpfs-disco-kit)
 
 # Infer MEM_TARGET automatically from convenience goals when not set explicitly

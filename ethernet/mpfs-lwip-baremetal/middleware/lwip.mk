@@ -26,7 +26,7 @@ LWIP_SRCS_C := $(wildcard $(LWIP_SRC_DIR)/core/*.c) \
 LWIP_APP_C  := $(LWIP_CORE_SRCS) \
                $(LWIP_APP_DIR)/http/httpd.c \
                $(LWIP_APP_DIR)/http/fs.c \
-               $(LWIP_APP_DIR)/tftp/*.c
+               $(LWIP_APP_DIR)/tftp/tftp.c
 
 
 # Exclude stock fs.c when using custom dynamic filesystem callbacks in web_dashboard.c

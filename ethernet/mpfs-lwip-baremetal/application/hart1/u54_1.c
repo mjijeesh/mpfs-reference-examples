@@ -41,7 +41,7 @@ void u54_1(void)
 
     snprintf(msg, sizeof(msg),
              "\r\n========================================================\r\n"
-             " %s - Bare-Metal lwIP NetApp\r\n"
+             " %s - Bare-Metal lwIP  Demo\r\n"
              " Entry @ 0x%010lx | Boot T+%u ms | Type 'help' for CLI\r\n"
              "========================================================\r\n",
              APP_BOARD_NAME,
